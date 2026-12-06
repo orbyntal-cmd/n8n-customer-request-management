@@ -3,21 +3,21 @@
   "nodes": [
     {
       "parameters": {
-        "formTitle": "Contact Us",
-        "formDescription": "for help contact us.",
+        "formTitle": "Let's Build Something Smarter.",
+        "formDescription": "Tell us about your project. We'll turn your ideas into smart automation.",
         "formFields": {
           "values": [
             {
               "fieldLabel": "Full Name",
               "fieldName": "fullName",
-              "placeholder": "Alex Morgan",
+              "placeholder": "e.g. Jordan Lee",
               "requiredField": true
             },
             {
               "fieldLabel": "Email Address",
               "fieldType": "email",
               "fieldName": "email",
-              "placeholder": "example@example.com",
+              "placeholder": "you@example.com",
               "requiredField": true
             },
             {
@@ -36,22 +36,23 @@
                     "option": "Technical Support"
                   }
                 ]
-              }
+              },
+              "requiredField": true
             },
             {
               "fieldLabel": "Message",
               "fieldType": "textarea",
               "fieldName": "message",
-              "placeholder": "Please input Your request in this Area",
+              "placeholder": "Tell us about your project or request...",
               "requiredField": true
             }
           ]
         },
         "responseMode": "lastNode",
         "options": {
-          "buttonLabel": "Submit Your Request",
-          "path": "customer-request",
-          "customCss": "\n:root {\n  --font-family: Inter, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif;\n  --font-weight-normal: 400;\n  --font-weight-bold: 650;\n\n  --font-size-body: 14px;\n  --font-size-label: 14px;\n  --font-size-input: 15px;\n  --font-size-header: 32px;\n  --font-size-paragraph: 15px;\n  --font-size-link: 13px;\n  --font-size-error: 12px;\n  --font-size-subheader: 16px;\n\n  /* Background */\n  --color-background: #080D18;\n  --color-card-bg: #111C2E;\n  --color-card-border: #263A55;\n  --color-card-shadow: rgba(0,0,0,0.45);\n\n  /* Text */\n  --color-header: #F8FAFC;\n  --color-header-subtext: #94A3B8;\n  --color-label: #DCE6F2;\n  --color-html-text: #B8C5D6;\n  --color-n8n-logo-text: #F8FAFC;\n\n  /* Accent */\n  --color-link: #FB923C;\n  --color-html-link: #FB923C;\n  --color-required: #FB923C;\n\n  /* Inputs */\n  --color-input-border: #34445E;\n  --color-input-text: #EAF2FF;\n  --color-focus-border: #F97316;\n\n  /* Button */\n  --color-submit-btn-bg: #F97316;\n  --color-submit-btn-text: #FFFFFF;\n\n  /* Status */\n  --color-error: #FB7185;\n  --color-clear-button-bg: #64748B;\n\n  /* Test notice */\n  --color-test-notice-text: #FBBF24;\n  --color-test-notice-bg: #292315;\n  --color-test-notice-border: #665027;\n\n  /* Shape */\n  --border-radius-card: 22px;\n  --card-border-radius: 22px;\n  --border-radius-input: 12px;\n  --border-radius-clear-btn: 50%;\n\n  /* Spacing */\n  --padding-container-top: 42px;\n  --padding-card: 38px;\n  --card-padding: 38px;\n  --padding-form-input: 15px;\n  --margin-bottom-card: 18px;\n  --card-margin-bottom: 18px;\n\n  /* Dimensions */\n  --container-width: 560px;\n  --submit-btn-height: 56px;\n  --checkbox-size: 19px;\n\n  --box-shadow-card: 0px 25px 65px 0px var(--color-card-shadow);\n  --opacity-placeholder: 0.55;\n}\n\n/* Dark input fields */\ninput,\ntextarea,\nselect {\n  background-color: #0B1424 !important;\n  color: #EAF2FF !important;\n  border: 1px solid #34445E !important;\n  border-radius: 12px !important;\n  padding: 15px !important;\n  transition: all 0.2s ease !important;\n}\n\n/* Placeholder */\ninput::placeholder,\ntextarea::placeholder {\n  color: #71839A !important;\n  opacity: 1 !important;\n}\n\n/* Focus effect */\ninput:focus,\ntextarea:focus,\nselect:focus {\n  background-color: #101D31 !important;\n  border-color: #F97316 !important;\n  outline: none !important;\n  box-shadow: 0 0 0 3px rgba(249,115,22,0.14) !important;\n}\n\n/* Dropdown options */\nselect option {\n  background-color: #111C2E;\n  color: #EAF2FF;\n}\n\n/* Submit button */\nbutton {\n  background: linear-gradient(135deg, #FF8A26, #F45B19) !important;\n  color: #FFFFFF !important;\n  border: none !important;\n  border-radius: 13px !important;\n  min-height: 56px;\n  font-weight: 700 !important;\n  box-shadow: 0 9px 24px rgba(249,115,22,0.22) !important;\n  transition: all 0.2s ease !important;\n}\n\nbutton:hover {\n  box-shadow: 0 12px 30px rgba(249,115,22,0.35) !important;\n  filter: brightness(1.08);\n}\n\nbutton:active {\n  transform: scale(0.98);\n}\n\n/* Labels */\nlabel {\n  color: #DCE6F2 !important;\n  font-weight: 600 !important;\n}\n"
+          "buttonLabel": "Send My Request",
+          "path": "customer-request-management",
+          "customCss": ":root {\n  --font-family: Inter, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif;\n  --font-weight-normal: 400;\n  --font-weight-bold: 650;\n  --font-size-body: 14px;\n  --font-size-label: 14px;\n  --font-size-input: 15px;\n  --font-size-header: 32px;\n  --font-size-paragraph: 15px;\n  --font-size-link: 13px;\n  --font-size-error: 12px;\n  --font-size-subheader: 16px;\n  --color-background: #080D18;\n  --color-card-bg: #111C2E;\n  --color-card-border: #263A55;\n  --color-card-shadow: rgba(0,0,0,0.45);\n  --color-header: #F8FAFC;\n  --color-header-subtext: #94A3B8;\n  --color-label: #DCE6F2;\n  --color-html-text: #B8C5D6;\n  --color-n8n-logo-text: #F8FAFC;\n  --color-link: #FB923C;\n  --color-html-link: #FB923C;\n  --color-required: #FB923C;\n  --color-input-border: #34445E;\n  --color-input-text: #EAF2FF;\n  --color-focus-border: #F97316;\n  --color-submit-btn-bg: #F97316;\n  --color-submit-btn-text: #FFFFFF;\n  --color-error: #FB7185;\n  --color-clear-button-bg: #64748B;\n  --color-test-notice-text: #FBBF24;\n  --color-test-notice-bg: #292315;\n  --color-test-notice-border: #665027;\n  --border-radius-card: 22px;\n  --card-border-radius: 22px;\n  --border-radius-input: 12px;\n  --border-radius-clear-btn: 50%;\n  --padding-container-top: 42px;\n  --padding-card: 38px;\n  --card-padding: 38px;\n  --padding-form-input: 15px;\n  --margin-bottom-card: 18px;\n  --card-margin-bottom: 18px;\n  --container-width: 560px;\n  --submit-btn-height: 56px;\n  --checkbox-size: 19px;\n  --box-shadow-card: 0px 25px 65px 0px var(--color-card-shadow);\n  --opacity-placeholder: 0.55;\n}\ninput, textarea, select {\n  background-color: #0B1424 !important;\n  color: #EAF2FF !important;\n  border: 1px solid #34445E !important;\n  border-radius: 12px !important;\n  padding: 15px !important;\n  transition: all 0.2s ease !important;\n}\ninput::placeholder, textarea::placeholder {\n  color: #71839A !important;\n  opacity: 1 !important;\n}\ninput:focus, textarea:focus, select:focus {\n  background-color: #101D31 !important;\n  border-color: #F97316 !important;\n  outline: none !important;\n  box-shadow: 0 0 0 3px rgba(249,115,22,0.14) !important;\n}\nselect option {\n  background-color: #111C2E;\n  color: #EAF2FF;\n}\nbutton {\n  background: linear-gradient(135deg, #FF8A26, #F45B19) !important;\n  color: #FFFFFF !important;\n  border: none !important;\n  border-radius: 13px !important;\n  min-height: 56px;\n  font-weight: 700 !important;\n  box-shadow: 0 9px 24px rgba(249,115,22,0.22) !important;\n  transition: all 0.2s ease !important;\n}\nbutton:hover {\n  box-shadow: 0 12px 30px rgba(249,115,22,0.35) !important;\n  filter: brightness(1.08);\n}\nbutton:active { transform: scale(0.98); }\nlabel {\n  color: #DCE6F2 !important;\n  font-weight: 600 !important;\n}"
         }
       },
       "type": "n8n-nodes-base.formTrigger",
@@ -60,13 +61,13 @@
         -160,
         0
       ],
-      "id": "14d2d4f9-a1ad-475e-b106-d6459da53f25",
+      "id": "818f2259-205e-4a50-b364-adfb2237a3ef",
       "name": "On form submission",
-      "webhookId": "744e2753-08d8-4b56-87ed-14fb40fd97d1"
+      "webhookId": "fc07fe40-436b-4157-b792-34285fc06415"
     },
     {
       "parameters": {
-        "chatId": "@orbyntal_automation",
+        "chatId": "YOUR_TELEGRAM_CHANNEL_USERNAME_OR_ID",
         "text": "={{ \"🔔 NEW CUSTOMER REQUEST\\n\\nName: \" + $json.fullName + \"\\nEmail: \" + $json.email + \"\\nRequest Type: \" + $json.requestType + \"\\n\\nMessage:\\n\" + $json.message + \"\\n\\n--------------------\\nAutomatically generated by n8n\" }}",
         "additionalFields": {}
       },
@@ -76,32 +77,21 @@
         48,
         -96
       ],
-      "id": "a2c70897-7bbe-4b04-ae15-838d40b61f66",
-      "name": "Send a text message",
-      "webhookId": "c851ff78-ed4a-4efe-bc62-3aa8895946f6",
-      "credentials": {
-        "telegramApi": {
-          "id": "9Hn16NA3vFKkC5vh",
-          "name": "Telegram account"
-        }
-      }
+      "id": "a80eae45-7758-4bc5-89e2-8b7471222836",
+      "name": "Send a text message"
     },
     {
       "parameters": {
         "operation": "append",
         "documentId": {
           "__rl": true,
-          "value": "1vxM3Dfn19yq_wSssNePv-TnnuWG7iIQhnC54-5cktI8",
-          "mode": "list",
-          "cachedResultName": "Customer Request Database",
-          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1vxM3Dfn19yq_wSssNePv-TnnuWG7iIQhnC54-5cktI8/edit?usp=drivesdk"
+          "value": "",
+          "mode": "list"
         },
         "sheetName": {
           "__rl": true,
-          "value": "gid=0",
-          "mode": "list",
-          "cachedResultName": "Requests",
-          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1vxM3Dfn19yq_wSssNePv-TnnuWG7iIQhnC54-5cktI8/edit#gid=0"
+          "value": "",
+          "mode": "list"
         },
         "columns": {
           "mappingMode": "defineBelow",
@@ -109,7 +99,7 @@
             "Name": "={{ $json.fullName }}",
             "Email": "={{ $json.email }}",
             "Request Type": "={{ $json.requestType }}",
-            "Submitted At": "={{ $json.submittedAt }}",
+            "Submitted At": "={{ $now.toISO() }}",
             "Message": "={{ $json.message }}"
           },
           "matchingColumns": [],
@@ -176,14 +166,8 @@
         48,
         80
       ],
-      "id": "8490df40-6125-4492-b157-943c70b3e38b",
-      "name": "Append row in sheet",
-      "credentials": {
-        "googleSheetsOAuth2Api": {
-          "id": "N6j5sLrP1OmEDxjr",
-          "name": "Google Sheets account"
-        }
-      }
+      "id": "3a3098e6-56b6-41c4-ba34-ed056c737559",
+      "name": "Append row in sheet"
     }
   ],
   "pinData": {},
@@ -208,15 +192,7 @@
   "active": false,
   "settings": {
     "executionOrder": "v1",
-    "binaryMode": "separate",
-    "availableInMCP": true
+    "binaryMode": "separate"
   },
-  "versionId": "ca11ba2b-db37-4dce-923b-617c8b6dfcfb",
-  "meta": {
-    "templateCredsSetupCompleted": true,
-    "instanceId": "a17f1ac9c353fca5d338a0026266a9c95e0b77f25d7b38cb3e7412118f13b05e"
-  },
-  "nodeGroups": [],
-  "id": "T7dPWxm8MnuxYaho",
   "tags": []
 }
